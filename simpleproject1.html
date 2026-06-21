@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Rock Paper scissors</title>
+</head>
+<body>
+    <p>Rock PAPER SEISSORS</p>
+    <button onclick="
+    const Randomnumber = Math.random();
+    let computerguess ='';
+    if(Randomnumber>=0 && Randomnumber<1/3){
+         computerguess=`Rock`;
+    } else if(Randomnumber>=1/3 && Randomnumber<2/3){
+         computerguess=`Paper`;
+    } else
+    { computerguess=`scissors`;
+    }
+     console.log(computerguess);
+    let result ='';
+   if(computerguess === `Rock`){
+        result='Tie';
+   }else if(computerguess === `Paper`){
+      result=`You lose`;
+   }else{
+     result=`you win`;
+   }
+   console.log(result);
+   alert(`You picked Rock,computerguess is ${computerguess} So, ${result}`);
+   " > Rock</button>
+    <button onclick="
+     Randomnumber = Math.random();
+      computerguess ='';
+    if(Randomnumber>=0 && Randomnumber<1/3){
+         computerguess=`Paper`;
+    } else if(Randomnumber>=1/3 && Randomnumber<2/3){
+         computerguess=`Rock`;
+    } else
+    { computerguess=`scissors`;
+    }
+     console.log(computerguess);
+       result ='';
+   if(computerguess === `Paper`){
+        result='Tie';
+   }else if(computerguess === `Rock`){
+      result=`You win`;
+   }else{
+     result=`you lose`;
+   }
+   console.log(result);
+   alert(`You picked Paper,computerguess is ${computerguess} So, ${result}`);
+     " >paper</button>
+    <button onclick="
+     Randomnumber = Math.random();
+     computerguess ='';
+    if(Randomnumber>=0 && Randomnumber<1/3){
+         computerguess=`Rock`;
+    } else if(Randomnumber>=1/3 && Randomnumber<2/3){
+         computerguess=`Paper`;
+    } else
+    { computerguess=`scissors`;
+    }
+     console.log(computerguess);
+      result ='';
+   if(computerguess === `scissors`){
+        result='Tie';
+   }else if(computerguess === `Paper`){
+      result=`You win`;
+   }else{
+     result=`you lose`;
+   }
+   console.log(result);
+   alert(`You picked scissors,computerguess is ${computerguess} So, ${result}`);
+     " >Scissor</button>
+    
+        
+
+
+    
+</body>
+</html>
